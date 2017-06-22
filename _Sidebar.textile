@@ -3,4 +3,5 @@
 * "Getting started":https://github.com/mentimjojo/Custom_FrameWork/wiki/Getting-started
 
 **Documentation**
+* "AutoLoader":https://github.com/mentimjojo/Custom_FrameWork/wiki/AutoLoader
 * "Settings":https://github.com/mentimjojo/Custom_FrameWork/wiki/Settings
