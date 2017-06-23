@@ -11,7 +11,7 @@ Settings::toggleDebug(bool)
 You can enable/disable SSL. If you enable it the website will automatically switch to SSL, even when you try to visit the website on non SSL. When you disable it, the website will force non SSL.
 
 ```php
-Settings:toggleSSL(bool)
+Settings::toggleSSL(bool)
 ```
 
 ### Timezone
