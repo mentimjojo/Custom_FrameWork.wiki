@@ -1,1 +1,29 @@
-The SQL class let's you create easily query's with you're database connections. 
+The SQL class let's you create easily query's with you're database connections. This class is completely static, so you don't have to create an instance of this object. This class supports method chaining.
+
+### Set connection (Optional)
+Set the connection to use. If you have a global connection set this method is not required. Otherwise it's required.
+
+`SQL::connection('name');`
+
+### Set query
+Set the query to run. If you're using PDO you can use ':parameter' in your query's. Those parameters will be replaced by the parameters method. More information about that underneath. 
+
+`SQL::setQuery('SELECT * FROM table');`
+
+
+### Set parameters
+Set the parameters for the query. This is only required when using PDO and parameters in you're query.
+
+`SQL::setParams(array('params'));`
+
+### Execute the query
+Execute and run's the query. Return's array if query was successful. If you want the return you need to use the method underneath.
+
+`SQL::execute();`
+
+### Get return of the query
+Get the return of the query. Return's the complete return.
+
+`SQL::getReturn();`
+
+
