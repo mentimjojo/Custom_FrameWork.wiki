@@ -3,37 +3,48 @@ The updater is an easy way to keep the framework up to date, and receive the new
 ### Get current release
 Get the current release which you're are using. Returns an array with version, release name and description.
 
-`FW_Updater::getCurrent();
+```php
+FW_Updater::getCurrent();
 ```
 
 ### Get latest release
 Get the latest release. Returns an array with version, release name and description.
 
-`FW_Updater::getLatest();
+```php
+FW_Updater::getLatest();
 ```
 
 ### Get one release
 Get one specific release. You can enter the version number as parameter. Returns an array with version, release name and description.
 
-`FW_Updater::getOneRelease('0.0.001');
+```php
+FW_Updater::getOneRelease('0.0.001');
 ```
 
 ### Get upcoming release
 Get upcoming release, with the latest features, bug fixes and changes. Returns an array with version, release name and description.
 
-`FW_Updater::getUpcomingRelease();
+```php
+FW_Updater::getUpcomingRelease();
+```
 
 ### Get all releases
 Get all public releases. Returns an multidimensional array with versions, release names, and descriptions. 
 
-`FW_Updater::getAllReleases();`
+```php
+FW_Updater::getAllReleases();
+```
 
 ### Find update
 Find an update for you're framework. If there is a update available it will return een Boolean on true, en new version number + change log.
 
-`FW_Updater::findUpdate();`
+```php
+FW_Updater::findUpdate();
+```
 
 ### Install update
 Install the available update. If success it will return an Boolean on true, if an error happend you will get an Boolean false, and the error message.
 
-`FW_Updater::installUpdate();`
+```php
+FW_Updater::installUpdate();
+```
