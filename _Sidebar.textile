@@ -6,3 +6,4 @@
 * "AutoLoader":https://github.com/mentimjojo/Custom_FrameWork/wiki/AutoLoader
 * "Settings":https://github.com/mentimjojo/Custom_FrameWork/wiki/Settings
 * "Updater":https://github.com/mentimjojo/Custom_FrameWork/wiki/Updater
+* "Database":https://github.com/mentimjojo/Custom_FrameWork/wiki/Database
