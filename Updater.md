@@ -24,3 +24,13 @@ Get upcoming release, with the latest features, bug fixes and changes. Returns a
 Get all public releases. Returns an multidimensional array with versions, release names, and descriptions. 
 
 `FW_Updater::getAllReleases();`
+
+### Find update
+Find an update for you're framework. If there is a update available it will return een Boolean on true, en new version number + change log.
+
+`FW_Updater::findUpdate();`
+
+### Install update
+Install the available update. If success it will return an Boolean on true, if an error happend you will get an Boolean false, and the error message.
+
+`FW_Updater::installUpdate();`
