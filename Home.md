@@ -1,4 +1,7 @@
 # Custom Framework - Build By T.Nijborg
+
+### Wiki is not complete yet. We are working on it so you can have the best possible documentation
+
 Welcome to the Custom FrameWork wiki. Here you can find all the documentation and explanation for how to use this framework.
 This wiki is created so you can easily understand how the framework works, and how you can use it to build fast, beautiful and big website applications.
 
