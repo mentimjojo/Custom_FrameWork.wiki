@@ -22,7 +22,7 @@ Execute and run's the query. Return's array if query was successful. If you want
 `SQL::execute();`
 
 ### Get return of the query
-Get the return of the query. Return's the complete return.
+Get the return of the query. Return's the complete return of the query.
 
 `SQL::getReturn();`
 
