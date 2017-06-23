@@ -6,7 +6,7 @@ Set the connection to use. If you have a global connection set this method is no
 `SQL::connection('name');`
 
 ### Set query
-Set the query to run. If you're using PDO you can use ':parameter' in your query's. Those parameters will be replaced by the parameters method. More information about that underneath. 
+Set the query to run. If you're using PDO for example, you can use ':parameter' in your query's. Those parameters will be replaced by the parameters method. More information about that underneath. 
 
 `SQL::setQuery('SELECT * FROM table');`
 
