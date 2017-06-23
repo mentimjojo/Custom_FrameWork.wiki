@@ -14,7 +14,7 @@ Set the query to run. If you're using PDO you can use ':parameter' in your query
 ### Set parameters (Optional)
 Set the parameters for the query. This is only required when using PDO and parameters in you're query.
 
-`SQL::setParams(array('params'));`
+`SQL::setParams(array('param1', 'param2', 'param3', 'etc'));`
 
 ### Execute the query
 Execute and run's the query. Return's array if query was successful. If you want the return you need to use the method underneath.
