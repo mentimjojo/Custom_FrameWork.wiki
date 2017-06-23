@@ -11,7 +11,7 @@ Set the query to run. If you're using PDO you can use ':parameter' in your query
 `SQL::setQuery('SELECT * FROM table');`
 
 
-### Set parameters
+### Set parameters (Optional)
 Set the parameters for the query. This is only required when using PDO and parameters in you're query.
 
 `SQL::setParams(array('params'));`
