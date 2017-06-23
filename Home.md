@@ -1,4 +1,4 @@
-# Custom Framework - Build By T.Nijborg
+# Custom Framework
 
 ### Wiki is not complete yet. We are working on it so you can have the best possible documentation
 
