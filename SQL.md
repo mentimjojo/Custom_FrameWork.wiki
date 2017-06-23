@@ -1,0 +1,1 @@
+The SQL class let's you create easily query's with you're database connections. 
