@@ -1,0 +1,1 @@
+The updater is an easy way to keep the framework up to date, and receive the newest features and bug fixes. 
