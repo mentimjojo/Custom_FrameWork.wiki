@@ -2,7 +2,7 @@
 * "Home":https://github.com/mentimjojo/Custom_FrameWork/wiki
 * "Getting started":https://github.com/mentimjojo/Custom_FrameWork/wiki/Getting-started
 
-**Basic**
+**Library's**
 * "AutoLoader":https://github.com/mentimjojo/Custom_FrameWork/wiki/AutoLoader
 * "Settings":https://github.com/mentimjojo/Custom_FrameWork/wiki/Settings
 * "Updater":https://github.com/mentimjojo/Custom_FrameWork/wiki/Updater
@@ -12,3 +12,7 @@
 **Database**
 * "Database":https://github.com/mentimjojo/Custom_FrameWork/wiki/Database
 * "SQL (Query's)":https://github.com/mentimjojo/Custom_FrameWork/wiki/SQL
+
+**Files**
+* "Upload":https://github.com/mentimjojo/Custom_FrameWork/wiki/Upload
+* "Download":https://github.com/mentimjojo/Custom_FrameWork/wiki/Download
