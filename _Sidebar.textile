@@ -9,3 +9,4 @@
 * "Database":https://github.com/mentimjojo/Custom_FrameWork/wiki/Database
 * "SQL (Query's)":https://github.com/mentimjojo/Custom_FrameWork/wiki/SQL
 * "Routes":https://github.com/mentimjojo/Custom_FrameWork/wiki/Routes
+* "Mail":https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail
