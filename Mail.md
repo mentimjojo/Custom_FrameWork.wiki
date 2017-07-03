@@ -1,12 +1,12 @@
 For easy mail sending the framework contains a build in mailer function. You can use this to easily create a mail and send it. It also contains a template system so you can set templates for specific mails. All templates and messages are in HTML. This class supports method chaining.
 
 __Class content:__
-* [Basic mail settings](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#basic-mail-settings)
-* [Receivers mail](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#receivers)
-* [Content mail](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#content-mail)
-* [Finish mail](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#finish-mail)
+* [Basic settings](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#basic-settings)
+* [Receivers](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#receivers)
+* [Content](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#content-mail)
+* [Finish](https://github.com/mentimjojo/Custom_FrameWork/wiki/Mail#finish-mail)
 
-## Basic mail settings
+## Basic settings
 This are the basic mail settings, such as template, sender, etc. 
 
 #### Create mail object
