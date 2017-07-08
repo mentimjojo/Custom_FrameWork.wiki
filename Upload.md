@@ -13,3 +13,10 @@ Set the upload path. The path is default set to files storage. But if you want t
 ```php
 $upload->setUploadPath('path/to/upload');
 ```
+
+### Set minimal file size
+Set the minimal file size that the uploaded file should have. The default minimal size is 0MB. Enter the file size in MB as the parameter.
+
+```php
+$upload->setMinSize(size);
+```
