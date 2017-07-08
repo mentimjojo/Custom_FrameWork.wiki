@@ -43,6 +43,13 @@ Set the file name, this is only required when using SQLite3 database.
 $database->setFileName('name');
 ```
 
+### Set credentials
+Set credentials for the connection with your Database.
+
+```php
+$database->setCredentials(host, db_name, user, password);
+```
+
 ### Create connection
 Create the connection. After this the connection is created and you will get an message back if the connection is successful.
 
