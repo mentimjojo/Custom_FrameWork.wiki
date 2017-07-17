@@ -1,10 +1,10 @@
 The build in database feature. You can use it to connect to you're database. Currently we support 4 different database engines. You will find everything underneath. This class supports method chaining.
 
 ## Engines supported
-* MySQL/PDO
-* MySQL/MySQLi
-* MSSQL
-* SQLite3
+* MySQL/PDO (pdo)
+* MySQL/MySQLi (mysqli)
+* MSSQL (mssql)
+* SQLite3 (sqlite3)
 
 ## Methods
 
@@ -23,7 +23,7 @@ $database->setName('name');
 ```
 
 ### Set the database connection engine
-Set the engine type of the database connection. See the list above for supported engines.
+Set the engine type of the database connection. See the list above for supported engines. Fill in the clean name, which is the name between the brackets.
 
 ```php
 $database->setEngine('engine');
