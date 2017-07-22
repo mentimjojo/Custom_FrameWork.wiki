@@ -3,7 +3,7 @@
 ### Wiki is not complete yet. We are working on it so you can have the best possible documentation
 
 Welcome to the Custom FrameWork wiki. Here you can find all the documentation and explanation for how to use this framework.
-This wiki is created so you can easily understand how the framework works, and how you can use it to build fast, beautiful and big applications.
+This wiki is created so you can easily understand how the framework works, and how you can use it to build fast, beautiful and big web applications.
 
 Before you start using this framework you're need to now a few things. Read them carefully because this is important. If you're ready to start, start [here](https://github.com/mentimjojo/Custom_FrameWork/wiki/Getting-started).
 
