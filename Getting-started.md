@@ -1,4 +1,4 @@
-#Getting started
+# Getting started
 Let's start with using this awesome framework. At first you need to know that all your programming from your site has to be written in the public folder, in the _'index.php'_. From here you load your complete system in.
  
 **Framework folder** -> The framework system itself. Don’t edit unless you know what you’re doing.
