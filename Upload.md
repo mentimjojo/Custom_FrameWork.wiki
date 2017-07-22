@@ -41,3 +41,24 @@ Set the maximal amount of files that can be uploaded.
 ```php
 $upload->setMinFiles(amount);
 ```
+
+### Allow file types
+Set the file types that are allowed to upload. Examples: pdf, png, jpg, etc.
+
+```php
+$upload->setFileTypes(array());
+```
+
+### Upload the file(s)
+Now you have set all the parameters. Now upload the incoming input and it contents.
+
+```php
+$upload->send();
+```
+
+### Get the return
+Get the return after the upload. Also included the errors returns when something went wrong.
+
+```php
+$upload->getReturn();
+```
