@@ -15,8 +15,29 @@ $upload->setUploadPath('path/to/upload');
 ```
 
 ### Set minimal file size
-Set the minimal file size that the uploaded file should have. The default minimal size is 0MB. Enter the file size in MB as the parameter.
+Set the minimal file size that the uploaded file should have. The default minimal size is 0MB. The size is in MB's.
 
 ```php
 $upload->setMinSize(size);
+```
+
+### Set maximal file size
+Set the maximal file size that the uploaded file can have. The default is 50MB. The size is in MB's.
+
+```php
+$upload->setMaxSize(size);
+```
+
+### Set minimal amount of files
+Set the minimal amount of files that should be uploaded.
+
+```php
+$upload->setMinFiles(amount);
+```
+
+### Set maximal amount of files
+Set the maximal amount of files that can be uploaded.
+
+```php
+$upload->setMinFiles(amount);
 ```
