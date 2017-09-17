@@ -1,6 +1,6 @@
 # Custom Framework
 **Framework Version:** 0.1.4 Pre-release                                               
-**Last update:** 17-09-2017
+**Last documentation update:** 17-09-2017
 
 ### Wiki is not complete yet. We are working on it so you have the best possible documentation
 
