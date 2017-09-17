@@ -11,7 +11,7 @@ $download = new Download();
 Set the name of the downloaded file. This name is used on the client side as the targeted file name.
 
 ```php
-// Without extension. So only name, not name.txt
+// Without extension. So only set name, not name.txt
 $download->setName("name");
 ```
 
