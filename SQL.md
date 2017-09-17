@@ -4,7 +4,7 @@ The SQL class let's you create easily query's with you're database connections. 
 Set the connection to use. If you have a global connection set this method is not required. Otherwise it's required.
 
 ```php
-SQL::connection('name');
+SQL::useConnection('name');
 ```
 
 ### Set query
@@ -19,7 +19,7 @@ SQL::setQuery('SELECT * FROM table');
 Set the parameters for the query. This is only required when using PDO and parameters in you're query.
 
 ```php
-SQL::setParams(array('param1', 'param2', 'param3', 'etc'));
+SQL::setParamameters(array('param1', 'param2', 'param3', 'etc'));
 ```
 
 ### Execute the query
