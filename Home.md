@@ -1,5 +1,5 @@
 # Custom Framework
-Framework Version: 0.1.4 Pre-release
+**Framework Version:** 0.1.4 Pre-release
 
 ### Wiki is not complete yet. We are working on it so you can have the best possible documentation
 
