@@ -1,6 +1,6 @@
 Upload files to _'resources/Storage/Files'_, you can upload 1 or multiple files. Based on the settings you give the class. This class supports method Chaining.
 
-### Create upload instance
+### Create upload object
 First you need to create an instance of the upload class.
 
 ```php
