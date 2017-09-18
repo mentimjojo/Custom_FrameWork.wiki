@@ -1,7 +1,7 @@
 The updater is an easy way to keep the framework up to date, and receive the newest features and bug fixes. The updater aso contains a releases system so you can access previous releases, but aso access upcoming releases. Beneath you will find all methods the updater contains.
 
 ### Set access token (Optional)
-If your ip get blocked by the Github api for connection to many times you can add a github access token so you have access again to updates. 
+If your ip get blocked by the Github api for connected to many times you can add a github access token so you have access again to updates. 
 
 ```php
 FW_Updater::setAccessToken("token");
