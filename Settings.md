@@ -22,14 +22,14 @@ Settings::setTimezone('Europe/Amsterdam')
 ```
 
 ### Set
-Set your own setting
+Set your own settings.
 
 ```php
 Settings::set("key", value);
 ```
 
 ### Get
-Get your own custom setting
+Get your own custom settings.
 
 ```php
 Settings::get("key");
