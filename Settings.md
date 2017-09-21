@@ -20,3 +20,17 @@ You can set the timezone of the server. The default timezone is _'Europe/Amsterd
 ```php
 Settings::setTimezone('Europe/Amsterdam')
 ```
+
+### Set
+Set your own setting
+
+```php
+Settings::set("key", value);
+```
+
+### Get
+Get your own custom setting
+
+```php
+Settings::get("key");
+```
